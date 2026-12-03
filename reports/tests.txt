@@ -50,6 +50,6 @@ test_request_error_counts_as_a_call_but_not_a_failed_model_answer (test_upgrade.
 test_response_rate_first_call_and_task_success_are_distinct (test_upgrade.UpgradeMetricTests.test_response_rate_first_call_and_task_success_are_distinct) ... ok
 
 ----------------------------------------------------------------------
-Ran 50 tests in 0.121s
+Ran 50 tests in 0.155s
 
 OK

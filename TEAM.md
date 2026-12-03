@@ -2,7 +2,9 @@
 
 - Tên nhóm: `TranXuanTruong`
 - Lớp: `L3A`
-- Bộ bài nộp: mã nguồn trong repository và `dist/TranXuanTruong-L3A-Lab19.zip`.
+- Nơi nộp: [repository GitHub của nhóm](https://github.com/XuanTruong28/K5-L3A-Track3-DAY19-TranXuanTruong-SyntheticDatasetLab), nhánh `main`.
+- Bộ bài nộp trong repo: code (`src/`, `scripts/`, `tests/`, các file cấu hình), dataset (`data/`), README, TEAM và báo cáo/bằng chứng (`docs/`, `reports/`).
+- Gói ZIP có thể tạo lại bằng `python scripts/package_submission.py` tại `dist/TranXuanTruong-L3A-Lab19.zip`; thư mục `dist/` không được lưu trong Git.
 - Task: sinh lịch học có ràng buộc bằng model local, chấm bằng code, lọc thành dataset.
 
 | STT | Họ và tên | MSSV | Phạm vi |
@@ -22,7 +24,7 @@ Phạm vi phụ trách: xác định task và điều kiện đúng; xây dựng
 - Environment có task theo seed, các hành động gán môn vào phòng/ca và trajectory state trước/sau.
 - Verifier kiểm JSON, đủ môn, ID, sức chứa, ca rảnh, trùng phòng và trùng giảng viên. Không tin state hoặc PASS do model tự khai.
 - Bộ red team có 22 ca cố ý sai, gồm `success=true`, JSON key trùng, thiếu/trùng môn, lịch đúng trên snapshot khác. Kết quả thực tế nằm trong `reports/redteam.json`.
-- Các lần thử không thành công được giữ riêng. Số liệu cuối trong `reports/summary.json`; dữ liệu đã giữ trong `data/accepted.jsonl`, mẫu loại và lý do trong `data/rejected.jsonl`.
+- Các lần thử không thành công được giữ riêng. Số liệu Main trong `reports/summary.json`; dữ liệu Main đã giữ trong `data/accepted.jsonl`, mẫu loại và lý do trong `data/rejected.jsonl`. Kết quả các giai đoạn bổ sung nằm trong `reports/upgrade/`, `reports/gpu_study/` và `reports/planner/`.
 - Giai đoạn 0.5B ban đầu: đợt phát triển sinh 36 lượt trên 12 task, 10 PASS/26 FAIL; loại 2 lịch PASS trùng, giữ 8 mẫu. Đánh giá thêm 12 task mới, khóa cấu hình trước khi chạy: 36 lượt, 8 PASS/28 FAIL, giữ riêng 8 mẫu đánh giá. Giai đoạn này gồm 161 record đã lưu, trong đó 3 lỗi request được đếm riêng, không tính thành FAIL của model.
 - Các đợt Main và Held-out dùng JSON schema và action mask cục bộ; pass rate phản ánh quá trình sinh có hỗ trợ ràng buộc từ code.
 - Bộ chấm đặc tả độc lập đối chiếu 2.427 ca, chưa thấy nhầm PASS/FAIL trong tập đã kiểm. Có baseline ngẫu nhiên 2.400 lượt và đếm chính xác số lịch hợp lệ; baseline không được tính vào số mẫu LLM.
