@@ -1,0 +1,40 @@
+[
+  {
+    "threads": 2,
+    "context_tokens": 2048,
+    "batch_tokens": 64,
+    "parallel_requests": 1,
+    "gpu_layers": 0,
+    "free_ram_start_mb": 7089.15,
+    "minimum_free_ram_mb": 5278.86,
+    "peak_server_working_set_mb": 1807.83,
+    "ram_floor_mb": 3072,
+    "server_working_set_budget_mb": 1800,
+    "pipeline_completed": false,
+    "server_stopped": true,
+    "sample_interval_seconds": 1,
+    "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f"
+  },
+  {
+    "threads": 2,
+    "context_tokens": 2048,
+    "batch_tokens": 64,
+    "parallel_requests": 1,
+    "gpu_layers": 0,
+    "free_ram_start_mb": 6993.23,
+    "minimum_free_ram_mb": 5266.82,
+    "peak_server_working_set_mb": 1694.33,
+    "ram_floor_mb": 3072,
+    "server_working_set_budget_mb": 2200,
+    "pipeline_completed": true,
+    "server_stopped": true,
+    "sample_interval_seconds": 1,
+    "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f",
+    "started_at_utc": "2026-12-03T09:56:22.324553+00:00",
+    "saved_records_at_start": 30,
+    "generator_active_at_shutdown": false,
+    "finished_at_utc": "2026-12-03T09:57:07.578786+00:00"
+  }
+]

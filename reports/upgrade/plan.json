@@ -1,0 +1,80 @@
+{
+  "locked_at_utc": "2026-12-03T09:47:07.766239+00:00",
+  "task_seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211
+  ],
+  "configs": {
+    "05": {
+      "base_url": "http://127.0.0.1:8019/v1",
+      "model": "qwen2.5-0.5b-instruct-q4_k_m",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "max_tokens": 400,
+      "timeout_seconds": 120,
+      "json_mode": true,
+      "structured_output": true,
+      "mask_local_constraints": true,
+      "start_seed": 200,
+      "task_count": 12,
+      "attempts_per_task": 3,
+      "generation_seed": 19000
+    },
+    "15": {
+      "base_url": "http://127.0.0.1:8019/v1",
+      "model": "qwen2.5-1.5b-instruct-q4_k_m",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "max_tokens": 400,
+      "timeout_seconds": 120,
+      "json_mode": true,
+      "structured_output": true,
+      "mask_local_constraints": true,
+      "start_seed": 200,
+      "task_count": 12,
+      "attempts_per_task": 3,
+      "generation_seed": 19000
+    }
+  },
+  "system_prompt_digest": "c199cdf0fe081588cdb3ef5fa3d25b68c59d0a487da49a442c4999df732500ce",
+  "policy": {
+    "version": "verifier-feedback-v1",
+    "max_calls_per_task": 3,
+    "initial_response": "Reuse model15 independent attempt 0 exactly; count as one logical call",
+    "repair_context": "Original task + most recent failed output + deterministic verifier diagnostic",
+    "feedback": "Error code, failing step, offending action, accepted prefix state; no solution or suggested assignment",
+    "sampling_seed": "Use the same task-specific seed as the corresponding independent attempt",
+    "stop": "Stop on first PASS or after two repairs; keep every real response"
+  },
+  "verifier_files_sha256": {
+    "src/verifier.py": "291d62c689bacc2e042d298bdfbe2afb9f9dba96a0d350f94e60c5e59a8e3a80",
+    "src/environment.py": "b54da3d7ed833d1b9cda9cca4f903850ad9791147c1f83c30b69051af84346bc",
+    "src/oracle.py": "d071e7275132b8a66e4b687cd51b49ac3af2f600792d6af846d1cd153e9b0c8a"
+  },
+  "model15_revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+  "model15_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "metrics": [
+    "first_call_success",
+    "task_success_within_3_calls",
+    "per_response_pass_rate",
+    "actual_new_calls",
+    "logical_calls",
+    "tokens",
+    "elapsed_seconds",
+    "RAM",
+    "unique_schedules"
+  ],
+  "selection_rule": "All seeds retained; no prompt or verifier tuning after viewing these outcomes",
+  "split": "New evaluation tasks, excluded from development training exports",
+  "plan_digest": "d19e43f175dff752fbb3b0261bc9436519218e8629bc654c03dcbe67e435863d"
+}

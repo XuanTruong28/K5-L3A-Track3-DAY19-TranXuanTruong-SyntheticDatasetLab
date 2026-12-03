@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "experiment_complete": true,
+  "actual_new_calls": 11,
+  "episodes_replayed": 12,
+  "full_messages_verified": true,
+  "no_calls_after_pass": true,
+  "initial_responses_counted_but_not_duplicated": true
+}

@@ -1,0 +1,69 @@
+{
+  "locked_at_utc": "2026-12-03T10:19:28.562671+00:00",
+  "configs": {
+    "15": {
+      "base_url": "http://127.0.0.1:8019/v1",
+      "model": "qwen2.5-1.5b-instruct-q4_k_m",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "max_tokens": 400,
+      "timeout_seconds": 120,
+      "json_mode": true,
+      "structured_output": true,
+      "mask_local_constraints": true,
+      "start_seed": 300,
+      "task_count": 12,
+      "attempts_per_task": 3,
+      "generation_seed": 19000
+    },
+    "3": {
+      "base_url": "http://127.0.0.1:8019/v1",
+      "model": "qwen2.5-3b-instruct-q4_k_m",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "max_tokens": 400,
+      "timeout_seconds": 120,
+      "json_mode": true,
+      "structured_output": true,
+      "mask_local_constraints": true,
+      "start_seed": 300,
+      "task_count": 12,
+      "attempts_per_task": 3,
+      "generation_seed": 19000
+    }
+  },
+  "task_seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311
+  ],
+  "system_prompt_digest": "c199cdf0fe081588cdb3ef5fa3d25b68c59d0a487da49a442c4999df732500ce",
+  "source_sha256": {
+    "src/environment.py": "b54da3d7ed833d1b9cda9cca4f903850ad9791147c1f83c30b69051af84346bc",
+    "src/verifier.py": "291d62c689bacc2e042d298bdfbe2afb9f9dba96a0d350f94e60c5e59a8e3a80",
+    "src/oracle.py": "d071e7275132b8a66e4b687cd51b49ac3af2f600792d6af846d1cd153e9b0c8a"
+  },
+  "assets_sha256": {
+    "llama-b12939-bin-win-cuda-12.4-x64.zip": "811c10c86ebef91d22bc03cf74c031f6f34f7fdfd1861002525cce0d5e05417b",
+    "cudart-llama-bin-win-cuda-12.4-x64.zip": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6"
+  },
+  "gpu_layers": 99,
+  "context_tokens": 2048,
+  "selection_rule": "All 12 new seeds retained, three candidates each, no prompt or verifier tuning",
+  "scope": "Paired local model comparison on new tasks with the same CUDA backend; no training claim",
+  "resource_policy": {
+    "ram_floor_mb": 3072,
+    "minimum_free_mb": 6144,
+    "working_set_budget_mb": 3584
+  },
+  "plan_digest": "06f7c44651950365a8e722fba7fcabd08f6c751c438c0488729c7788120f8974"
+}

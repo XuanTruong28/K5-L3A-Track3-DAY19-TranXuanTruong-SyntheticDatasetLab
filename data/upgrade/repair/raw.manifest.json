@@ -1,0 +1,30 @@
+{
+  "run_id": "2fcf841110302a901782dfe32f64abdd17bbd5b34644d8c423acf08ff4c8f1a7",
+  "repair_version": "1.0.0",
+  "config": {
+    "base_url": "http://127.0.0.1:8019/v1",
+    "model": "qwen2.5-1.5b-instruct-q4_k_m",
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "max_tokens": 400,
+    "timeout_seconds": 120,
+    "json_mode": true,
+    "structured_output": true,
+    "mask_local_constraints": true,
+    "start_seed": 200,
+    "task_count": 12,
+    "attempts_per_task": 3,
+    "generation_seed": 19000
+  },
+  "policy": {
+    "version": "verifier-feedback-v1",
+    "max_calls_per_task": 3,
+    "initial_response": "Reuse model15 independent attempt 0 exactly; count as one logical call",
+    "repair_context": "Original task + most recent failed output + deterministic verifier diagnostic",
+    "feedback": "Error code, failing step, offending action, accepted prefix state; no solution or suggested assignment",
+    "sampling_seed": "Use the same task-specific seed as the corresponding independent attempt",
+    "stop": "Stop on first PASS or after two repairs; keep every real response"
+  },
+  "plan_digest": "d19e43f175dff752fbb3b0261bc9436519218e8629bc654c03dcbe67e435863d",
+  "initial_records_digest": "ca2dbf392abd59bcde6b178822847736515392576b579987054b133127900d59"
+}

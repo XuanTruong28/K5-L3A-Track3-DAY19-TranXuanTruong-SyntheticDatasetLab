@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "experiment_complete": false,
+  "missing_attempts": 4,
+  "records_replayed": 50,
+  "accepted_checked": 0,
+  "rejected_checked": 50,
+  "manifest_checked": true,
+  "exports_and_summary_match": true
+}

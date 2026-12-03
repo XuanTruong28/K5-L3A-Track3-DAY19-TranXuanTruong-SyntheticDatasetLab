@@ -1,0 +1,107 @@
+{
+  "verifier_version": "1.0.0",
+  "raw_records_digest": "d5c661befcf340b346f64d806df581649ea97e838bebf68368f1398b4dcc342d",
+  "run_ids": [
+    "603f8c519f4ffd6e236261e3ffe7ab9ec9169c2e8c9b9a7b9dd05e0a27fd7d39"
+  ],
+  "models": [
+    "qwen2.5-0.5b-instruct-q4_k_m"
+  ],
+  "sources": {
+    "local_llm": 50
+  },
+  "task_count": 17,
+  "total_attempts": 50,
+  "model_responses": 50,
+  "generation_errors": 0,
+  "pass_before_dedupe": 0,
+  "fail_verification": 50,
+  "duplicate_passes": 0,
+  "accepted_unique": 0,
+  "rejected_total": 50,
+  "pass_rate_responses": 0.0,
+  "pass_rate_all_attempts": 0.0,
+  "tasks_with_both_pass_and_fail": 0,
+  "tasks_with_no_pass": 17,
+  "tasks_all_pass": 0,
+  "rejection_reasons": {
+    "course_unavailable": 6,
+    "duplicate_course": 2,
+    "invalid_json": 2,
+    "invalid_output_schema": 7,
+    "room_conflict": 3,
+    "room_too_small": 3,
+    "teacher_unavailable": 2,
+    "wrong_action_count": 25
+  },
+  "by_difficulty": {
+    "easy": {
+      "FAIL": 18
+    },
+    "hard": {
+      "FAIL": 15
+    },
+    "medium": {
+      "FAIL": 17
+    }
+  },
+  "per_task": {
+    "schedule-0000-easy": {
+      "FAIL": 3
+    },
+    "schedule-0001-medium": {
+      "FAIL": 3
+    },
+    "schedule-0002-hard": {
+      "FAIL": 3
+    },
+    "schedule-0003-easy": {
+      "FAIL": 3
+    },
+    "schedule-0004-medium": {
+      "FAIL": 3
+    },
+    "schedule-0005-hard": {
+      "FAIL": 3
+    },
+    "schedule-0006-easy": {
+      "FAIL": 3
+    },
+    "schedule-0007-medium": {
+      "FAIL": 3
+    },
+    "schedule-0008-hard": {
+      "FAIL": 3
+    },
+    "schedule-0009-easy": {
+      "FAIL": 3
+    },
+    "schedule-0010-medium": {
+      "FAIL": 3
+    },
+    "schedule-0011-hard": {
+      "FAIL": 3
+    },
+    "schedule-0012-easy": {
+      "FAIL": 3
+    },
+    "schedule-0013-medium": {
+      "FAIL": 3
+    },
+    "schedule-0014-hard": {
+      "FAIL": 3
+    },
+    "schedule-0015-easy": {
+      "FAIL": 3
+    },
+    "schedule-0016-medium": {
+      "FAIL": 2
+    }
+  },
+  "total_generation_seconds": 159.9548,
+  "usage_totals": {
+    "prompt_tokens": 16932,
+    "completion_tokens": 5472,
+    "total_tokens": 22404
+  }
+}

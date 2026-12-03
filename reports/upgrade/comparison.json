@@ -1,0 +1,518 @@
+{
+  "plan_digest": "d19e43f175dff752fbb3b0261bc9436519218e8629bc654c03dcbe67e435863d",
+  "task_count": 12,
+  "model05": {
+    "summary": {
+      "verifier_version": "1.0.0",
+      "raw_records_digest": "e447815382ac11af4a6603eaafaf4eff21ca52da28be0d948a9c7097837b97cb",
+      "run_ids": [
+        "7540c1a6046def139bda580f71a39621d16d00ac88bbab1541f456b66328585c"
+      ],
+      "models": [
+        "qwen2.5-0.5b-instruct-q4_k_m"
+      ],
+      "sources": {
+        "local_llm": 36
+      },
+      "task_count": 12,
+      "total_attempts": 36,
+      "model_responses": 36,
+      "generation_errors": 0,
+      "pass_before_dedupe": 7,
+      "fail_verification": 29,
+      "duplicate_passes": 1,
+      "accepted_unique": 6,
+      "rejected_total": 30,
+      "pass_rate_responses": 0.19444444444444445,
+      "pass_rate_all_attempts": 0.19444444444444445,
+      "tasks_with_both_pass_and_fail": 5,
+      "tasks_with_no_pass": 7,
+      "tasks_all_pass": 0,
+      "rejection_reasons": {
+        "duplicate_schedule": 1,
+        "room_conflict": 20,
+        "teacher_conflict": 9
+      },
+      "by_difficulty": {
+        "easy": {
+          "PASS": 3,
+          "FAIL": 9
+        },
+        "hard": {
+          "FAIL": 12
+        },
+        "medium": {
+          "PASS": 4,
+          "FAIL": 8
+        }
+      },
+      "per_task": {
+        "schedule-0200-hard": {
+          "FAIL": 3
+        },
+        "schedule-0201-easy": {
+          "PASS": 1,
+          "FAIL": 2
+        },
+        "schedule-0202-medium": {
+          "PASS": 2,
+          "FAIL": 1
+        },
+        "schedule-0203-hard": {
+          "FAIL": 3
+        },
+        "schedule-0204-easy": {
+          "PASS": 2,
+          "FAIL": 1
+        },
+        "schedule-0205-medium": {
+          "PASS": 1,
+          "FAIL": 2
+        },
+        "schedule-0206-hard": {
+          "FAIL": 3
+        },
+        "schedule-0207-easy": {
+          "FAIL": 3
+        },
+        "schedule-0208-medium": {
+          "FAIL": 3
+        },
+        "schedule-0209-hard": {
+          "FAIL": 3
+        },
+        "schedule-0210-easy": {
+          "FAIL": 3
+        },
+        "schedule-0211-medium": {
+          "PASS": 1,
+          "FAIL": 2
+        }
+      },
+      "total_generation_seconds": 104.7554,
+      "usage_totals": {
+        "prompt_tokens": 12366,
+        "completion_tokens": 2713,
+        "total_tokens": 15079
+      }
+    },
+    "first_call_pass_tasks": 2,
+    "first_call_task_rate": 0.16666666666666666,
+    "task_success_within_3_calls": 5,
+    "task_success_rate_within_3_calls": 0.4166666666666667,
+    "saved_call_records": 36,
+    "maximum_saved_candidates_per_task": 3,
+    "record_scope": "Completed raw response/error records; separately recorded interrupted requests are excluded",
+    "known_begun_requests": 36
+  },
+  "model15": {
+    "summary": {
+      "verifier_version": "1.0.0",
+      "raw_records_digest": "ca2dbf392abd59bcde6b178822847736515392576b579987054b133127900d59",
+      "run_ids": [
+        "f5864f07777672541eb97a4780533a85b0e4bb12cdb543db38d4fa60aeef732b"
+      ],
+      "models": [
+        "qwen2.5-1.5b-instruct-q4_k_m"
+      ],
+      "sources": {
+        "local_llm": 36
+      },
+      "task_count": 12,
+      "total_attempts": 36,
+      "model_responses": 36,
+      "generation_errors": 0,
+      "pass_before_dedupe": 16,
+      "fail_verification": 20,
+      "duplicate_passes": 4,
+      "accepted_unique": 12,
+      "rejected_total": 24,
+      "pass_rate_responses": 0.4444444444444444,
+      "pass_rate_all_attempts": 0.4444444444444444,
+      "tasks_with_both_pass_and_fail": 5,
+      "tasks_with_no_pass": 4,
+      "tasks_all_pass": 3,
+      "rejection_reasons": {
+        "duplicate_schedule": 4,
+        "room_conflict": 12,
+        "teacher_conflict": 8
+      },
+      "by_difficulty": {
+        "easy": {
+          "PASS": 7,
+          "FAIL": 5
+        },
+        "hard": {
+          "FAIL": 12
+        },
+        "medium": {
+          "PASS": 9,
+          "FAIL": 3
+        }
+      },
+      "per_task": {
+        "schedule-0200-hard": {
+          "FAIL": 3
+        },
+        "schedule-0201-easy": {
+          "PASS": 2,
+          "FAIL": 1
+        },
+        "schedule-0202-medium": {
+          "PASS": 1,
+          "FAIL": 2
+        },
+        "schedule-0203-hard": {
+          "FAIL": 3
+        },
+        "schedule-0204-easy": {
+          "PASS": 1,
+          "FAIL": 2
+        },
+        "schedule-0205-medium": {
+          "PASS": 3
+        },
+        "schedule-0206-hard": {
+          "FAIL": 3
+        },
+        "schedule-0207-easy": {
+          "PASS": 1,
+          "FAIL": 2
+        },
+        "schedule-0208-medium": {
+          "PASS": 2,
+          "FAIL": 1
+        },
+        "schedule-0209-hard": {
+          "FAIL": 3
+        },
+        "schedule-0210-easy": {
+          "PASS": 3
+        },
+        "schedule-0211-medium": {
+          "PASS": 3
+        }
+      },
+      "total_generation_seconds": 252.5465,
+      "usage_totals": {
+        "prompt_tokens": 12366,
+        "completion_tokens": 3812,
+        "total_tokens": 16178
+      }
+    },
+    "first_call_pass_tasks": 6,
+    "first_call_task_rate": 0.5,
+    "task_success_within_3_calls": 8,
+    "task_success_rate_within_3_calls": 0.6666666666666666,
+    "saved_call_records": 36,
+    "maximum_saved_candidates_per_task": 3,
+    "record_scope": "Completed raw response/error records; separately recorded interrupted requests are excluded",
+    "known_begun_requests": 37
+  },
+  "model15_feedback": {
+    "first_call_pass_tasks": 6,
+    "task_success_within_3_calls": 7,
+    "task_count": 12,
+    "task_success_rate_within_3_calls": 0.5833333333333334,
+    "initial_failures": 6,
+    "initial_failures_repaired": 1,
+    "actual_new_repair_calls": 11,
+    "initial_response_references_reused": 12,
+    "logical_calls_including_reused_initial": 23,
+    "logical_response_pass_rate": 0.30434782608695654,
+    "new_generation_errors": 0,
+    "logical_usage_totals": {
+      "prompt_tokens": 10924,
+      "completion_tokens": 2882,
+      "total_tokens": 13806
+    },
+    "logical_elapsed_seconds": 211.6927,
+    "maximum_calls_per_task": 3,
+    "interpretation": "Compare task success within the same maximum call budget, not repair response rate vs independent response rate"
+  },
+  "random_baseline": {
+    "source": "python_random_baseline_not_llm",
+    "attempts": 1200,
+    "passes": 315,
+    "pass_rate": 0.2625,
+    "exact_task_balanced_pass_probability": 0.2446711033950617,
+    "equal_budget_attempts": 36,
+    "equal_budget_passes": 5
+  },
+  "model15_diversity": [
+    {
+      "task_id": "schedule-0200-hard",
+      "difficulty": "hard",
+      "local_action_combinations": 864,
+      "valid_schedule_count": 3,
+      "uniform_local_random_exact_pass_probability": 0.003472222222222222,
+      "observed_unique_pass_schedules": 0,
+      "observed_valid_solution_coverage": 0.0
+    },
+    {
+      "task_id": "schedule-0201-easy",
+      "difficulty": "easy",
+      "local_action_combinations": 108,
+      "valid_schedule_count": 48,
+      "uniform_local_random_exact_pass_probability": 0.4444444444444444,
+      "observed_unique_pass_schedules": 2,
+      "observed_valid_solution_coverage": 0.041666666666666664
+    },
+    {
+      "task_id": "schedule-0202-medium",
+      "difficulty": "medium",
+      "local_action_combinations": 64,
+      "valid_schedule_count": 14,
+      "uniform_local_random_exact_pass_probability": 0.21875,
+      "observed_unique_pass_schedules": 1,
+      "observed_valid_solution_coverage": 0.07142857142857142
+    },
+    {
+      "task_id": "schedule-0203-hard",
+      "difficulty": "hard",
+      "local_action_combinations": 3456,
+      "valid_schedule_count": 16,
+      "uniform_local_random_exact_pass_probability": 0.004629629629629629,
+      "observed_unique_pass_schedules": 0,
+      "observed_valid_solution_coverage": 0.0
+    },
+    {
+      "task_id": "schedule-0204-easy",
+      "difficulty": "easy",
+      "local_action_combinations": 36,
+      "valid_schedule_count": 16,
+      "uniform_local_random_exact_pass_probability": 0.4444444444444444,
+      "observed_unique_pass_schedules": 1,
+      "observed_valid_solution_coverage": 0.0625
+    },
+    {
+      "task_id": "schedule-0205-medium",
+      "difficulty": "medium",
+      "local_action_combinations": 128,
+      "valid_schedule_count": 32,
+      "uniform_local_random_exact_pass_probability": 0.25,
+      "observed_unique_pass_schedules": 2,
+      "observed_valid_solution_coverage": 0.0625
+    },
+    {
+      "task_id": "schedule-0206-hard",
+      "difficulty": "hard",
+      "local_action_combinations": 2048,
+      "valid_schedule_count": 16,
+      "uniform_local_random_exact_pass_probability": 0.0078125,
+      "observed_unique_pass_schedules": 0,
+      "observed_valid_solution_coverage": 0.0
+    },
+    {
+      "task_id": "schedule-0207-easy",
+      "difficulty": "easy",
+      "local_action_combinations": 36,
+      "valid_schedule_count": 16,
+      "uniform_local_random_exact_pass_probability": 0.4444444444444444,
+      "observed_unique_pass_schedules": 1,
+      "observed_valid_solution_coverage": 0.0625
+    },
+    {
+      "task_id": "schedule-0208-medium",
+      "difficulty": "medium",
+      "local_action_combinations": 36,
+      "valid_schedule_count": 4,
+      "uniform_local_random_exact_pass_probability": 0.1111111111111111,
+      "observed_unique_pass_schedules": 1,
+      "observed_valid_solution_coverage": 0.25
+    },
+    {
+      "task_id": "schedule-0209-hard",
+      "difficulty": "hard",
+      "local_action_combinations": 3456,
+      "valid_schedule_count": 24,
+      "uniform_local_random_exact_pass_probability": 0.006944444444444444,
+      "observed_unique_pass_schedules": 0,
+      "observed_valid_solution_coverage": 0.0
+    },
+    {
+      "task_id": "schedule-0210-easy",
+      "difficulty": "easy",
+      "local_action_combinations": 16,
+      "valid_schedule_count": 8,
+      "uniform_local_random_exact_pass_probability": 0.5,
+      "observed_unique_pass_schedules": 1,
+      "observed_valid_solution_coverage": 0.125
+    },
+    {
+      "task_id": "schedule-0211-medium",
+      "difficulty": "medium",
+      "local_action_combinations": 8,
+      "valid_schedule_count": 4,
+      "uniform_local_random_exact_pass_probability": 0.5,
+      "observed_unique_pass_schedules": 3,
+      "observed_valid_solution_coverage": 0.75
+    }
+  ],
+  "merged_model15_unique_accepted": 13,
+  "merged_model15_rejected": 34,
+  "new_saved_response_records": 83,
+  "all_new_model_responses": 83,
+  "runtime": {
+    "model05": {
+      "threads": 2,
+      "context_tokens": 2048,
+      "batch_tokens": 64,
+      "parallel_requests": 1,
+      "gpu_layers": 0,
+      "free_ram_start_mb": 6439.96,
+      "minimum_free_ram_mb": 5889.77,
+      "peak_server_working_set_mb": 579.2,
+      "ram_floor_mb": 2048,
+      "server_working_set_budget_mb": 1200,
+      "pipeline_completed": true,
+      "server_stopped": true,
+      "sample_interval_seconds": 1,
+      "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f"
+    },
+    "model15": {
+      "threads": 2,
+      "context_tokens": 2048,
+      "batch_tokens": 64,
+      "parallel_requests": 1,
+      "gpu_layers": 0,
+      "free_ram_start_mb": 6993.23,
+      "minimum_free_ram_mb": 5266.82,
+      "peak_server_working_set_mb": 1694.33,
+      "ram_floor_mb": 3072,
+      "server_working_set_budget_mb": 2200,
+      "pipeline_completed": true,
+      "server_stopped": true,
+      "sample_interval_seconds": 1,
+      "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f",
+      "started_at_utc": "2026-12-03T09:56:22.324553+00:00",
+      "saved_records_at_start": 30,
+      "generator_active_at_shutdown": false,
+      "finished_at_utc": "2026-12-03T09:57:07.578786+00:00"
+    },
+    "feedback": {
+      "threads": 2,
+      "context_tokens": 2048,
+      "batch_tokens": 64,
+      "parallel_requests": 1,
+      "gpu_layers": 0,
+      "free_ram_start_mb": 7049.19,
+      "minimum_free_ram_mb": 5183.55,
+      "peak_server_working_set_mb": 1803.82,
+      "ram_floor_mb": 3072,
+      "server_working_set_budget_mb": 2200,
+      "pipeline_completed": true,
+      "server_stopped": true,
+      "sample_interval_seconds": 1,
+      "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f",
+      "started_at_utc": "2026-12-03T09:57:37.833087+00:00",
+      "saved_records_at_start": 0,
+      "generator_active_at_shutdown": false,
+      "finished_at_utc": "2026-12-03T09:59:23.829289+00:00"
+    }
+  },
+  "model15_runtime_sessions": [
+    {
+      "threads": 2,
+      "context_tokens": 2048,
+      "batch_tokens": 64,
+      "parallel_requests": 1,
+      "gpu_layers": 0,
+      "free_ram_start_mb": 7089.15,
+      "minimum_free_ram_mb": 5278.86,
+      "peak_server_working_set_mb": 1807.83,
+      "ram_floor_mb": 3072,
+      "server_working_set_budget_mb": 1800,
+      "pipeline_completed": false,
+      "server_stopped": true,
+      "sample_interval_seconds": 1,
+      "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f"
+    },
+    {
+      "threads": 2,
+      "context_tokens": 2048,
+      "batch_tokens": 64,
+      "parallel_requests": 1,
+      "gpu_layers": 0,
+      "free_ram_start_mb": 6993.23,
+      "minimum_free_ram_mb": 5266.82,
+      "peak_server_working_set_mb": 1694.33,
+      "ram_floor_mb": 3072,
+      "server_working_set_budget_mb": 2200,
+      "pipeline_completed": true,
+      "server_stopped": true,
+      "sample_interval_seconds": 1,
+      "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f",
+      "started_at_utc": "2026-12-03T09:56:22.324553+00:00",
+      "saved_records_at_start": 30,
+      "generator_active_at_shutdown": false,
+      "finished_at_utc": "2026-12-03T09:57:07.578786+00:00"
+    }
+  ],
+  "repair_audit": {
+    "status": "PASS",
+    "experiment_complete": true,
+    "actual_new_calls": 11,
+    "episodes_replayed": 12,
+    "full_messages_verified": true,
+    "no_calls_after_pass": true,
+    "initial_responses_counted_but_not_duplicated": true
+  },
+  "paired_model_comparison": true,
+  "verifier_unchanged_since_plan": true,
+  "evaluation_only_tasks": [
+    "schedule-0200-hard",
+    "schedule-0201-easy",
+    "schedule-0202-medium",
+    "schedule-0203-hard",
+    "schedule-0204-easy",
+    "schedule-0205-medium",
+    "schedule-0206-hard",
+    "schedule-0207-easy",
+    "schedule-0208-medium",
+    "schedule-0209-hard",
+    "schedule-0210-easy",
+    "schedule-0211-medium"
+  ],
+  "infrastructure_interruption": {
+    "event": "model_working_set_guard_interruption",
+    "saved_response_records": 30,
+    "resource_report": {
+      "threads": 2,
+      "context_tokens": 2048,
+      "batch_tokens": 64,
+      "parallel_requests": 1,
+      "gpu_layers": 0,
+      "free_ram_start_mb": 7089.15,
+      "minimum_free_ram_mb": 5278.86,
+      "peak_server_working_set_mb": 1807.83,
+      "ram_floor_mb": 3072,
+      "server_working_set_budget_mb": 1800,
+      "pipeline_completed": false,
+      "server_stopped": true,
+      "sample_interval_seconds": 1,
+      "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f"
+    },
+    "inflight_request_without_saved_response": 1,
+    "inflight_task_id": "schedule-0210-easy",
+    "inflight_attempt": 0,
+    "evidence": [
+      "3.32.160.890 I slot print_timing: id  0 | task 3112 |   graph reallocs =          0    /     0        (same size) / (changed size)",
+      "3.32.160.925 I slot      release: id  0 | task 3112 | stop processing: n_tokens = 491, truncated = 0",
+      "3.32.178.664 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.395 (> 0.100 thold), f_keep = 0.244",
+      "3.32.182.463 I slot launch_slot_: id  0 | task 3212 | processing task, is_child = 0"
+    ],
+    "accounting": "One begun request has no saved response and is counted separately from completed raw records; no answer, verdict, duration or token usage is assigned to it.",
+    "change": "Process budget raised from 1800 to 2200 MB, free RAM floor remains 3072 MB; generation configuration and verifier unchanged."
+  },
+  "known_begun_requests_including_interruption": 84,
+  "completed_candidate_budget_matched": true,
+  "strict_initiated_request_budget_matched": false,
+  "budget_limitation": "One 1.5B request was interrupted by the memory guard and retried. Paired analyses compare three saved candidates per task; initiated request budgets are not exactly matched."
+}

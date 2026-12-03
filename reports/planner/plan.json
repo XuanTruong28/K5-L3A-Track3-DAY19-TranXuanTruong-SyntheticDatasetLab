@@ -1,0 +1,44 @@
+{
+  "locked_at_utc": "2026-12-03T10:26:56.096667+00:00",
+  "config": {
+    "base_url": "http://127.0.0.1:8019/v1",
+    "model": "qwen2.5-3b-instruct-q4_k_m",
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "max_tokens": 400,
+    "timeout_seconds": 120,
+    "json_mode": true,
+    "structured_output": true,
+    "mask_local_constraints": true,
+    "start_seed": 400,
+    "task_count": 12,
+    "attempts_per_task": 3,
+    "generation_seed": 19000
+  },
+  "task_seeds": [
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411
+  ],
+  "draft_max_tokens": 600,
+  "max_calls_per_task": 3,
+  "method": "Visible schedule draft, structured final candidate, at most one all-conflicts diagnostic repair",
+  "source_sha256": {
+    "src/environment.py": "b54da3d7ed833d1b9cda9cca4f903850ad9791147c1f83c30b69051af84346bc",
+    "src/verifier.py": "291d62c689bacc2e042d298bdfbe2afb9f9dba96a0d350f94e60c5e59a8e3a80",
+    "src/oracle.py": "d071e7275132b8a66e4b687cd51b49ac3af2f600792d6af846d1cd153e9b0c8a"
+  },
+  "baseline": "Three independent JSON candidates from the same 3B model on the same tasks",
+  "cost_limitation": "Same maximum API-call budget, different token budget; draft uses up to 600 tokens, final/repair up to 400",
+  "selection_rule": "Retain every task and all calls; no tuning after these outcomes",
+  "plan_digest": "93e27ba864e9b3749e5df8400e1c9707d334b89c687e987ff6526716499a3511"
+}

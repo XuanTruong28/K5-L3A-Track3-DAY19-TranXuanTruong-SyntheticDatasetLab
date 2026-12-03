@@ -1,0 +1,40 @@
+{
+  "development_task_ids": [
+    "schedule-0000-easy",
+    "schedule-0001-medium",
+    "schedule-0002-hard",
+    "schedule-0003-easy",
+    "schedule-0004-medium",
+    "schedule-0005-hard",
+    "schedule-0006-easy",
+    "schedule-0007-medium",
+    "schedule-0008-hard",
+    "schedule-0009-easy",
+    "schedule-0010-medium",
+    "schedule-0011-hard"
+  ],
+  "heldout_task_ids": [
+    "schedule-0100-medium",
+    "schedule-0101-hard",
+    "schedule-0102-easy",
+    "schedule-0103-medium",
+    "schedule-0104-hard",
+    "schedule-0105-easy",
+    "schedule-0106-medium",
+    "schedule-0107-hard",
+    "schedule-0108-easy",
+    "schedule-0109-medium",
+    "schedule-0110-hard",
+    "schedule-0111-easy"
+  ],
+  "development_raw": "data/raw.jsonl",
+  "heldout_raw": "data/heldout/raw.jsonl",
+  "task_id_overlap": 0,
+  "task_hash_overlap": 0,
+  "training_exports": [
+    "data/sft.jsonl",
+    "data/preferences.jsonl"
+  ],
+  "heldout_excluded_from_training_exports": true,
+  "note": "No model training performed; task split evaluates the frozen data generator"
+}

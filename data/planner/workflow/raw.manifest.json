@@ -1,0 +1,5 @@
+{
+  "run_id": "2ac2588fdde5107fb4491f9b8ec3c373429b219c119e1e8bfaf1b62a0765f3ac",
+  "plan_digest": "93e27ba864e9b3749e5df8400e1c9707d334b89c687e987ff6526716499a3511",
+  "draft_system": "Produce a visible working draft schedule, not private thoughts. Give one complete table with course, teacher, room and slot. Check every pair for room/teacher overlap, capacity and availability. If a conflict is found, revise the table before presenting the final draft table. Keep the response concise; no need for JSON. Do not claim success unless checked."
+}

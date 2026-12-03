@@ -1,0 +1,23 @@
+{
+  "threads": 2,
+  "context_tokens": 2048,
+  "batch_tokens": 64,
+  "parallel_requests": 1,
+  "gpu_layers": 99,
+  "free_ram_start_mb": 7431.95,
+  "minimum_free_ram_mb": 4432.95,
+  "peak_server_working_set_mb": 2964.36,
+  "ram_floor_mb": 3072,
+  "server_working_set_budget_mb": 3584,
+  "pipeline_completed": true,
+  "server_stopped": true,
+  "sample_interval_seconds": 1,
+  "model_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f",
+  "started_at_utc": "2026-12-03T10:28:58.053147+00:00",
+  "saved_records_at_start": 0,
+  "gpu_offloaded_layers": 37,
+  "gpu_total_layers": 37,
+  "generator_active_at_shutdown": false,
+  "finished_at_utc": "2026-12-03T10:30:16.782667+00:00"
+}

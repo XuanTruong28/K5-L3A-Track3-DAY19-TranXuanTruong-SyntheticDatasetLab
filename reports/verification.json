@@ -1,0 +1,168 @@
+{
+  "timestamp_utc": "2026-12-03T10:41:55.936549+00:00",
+  "python": "3.14.6",
+  "mode": "offline_saved_outputs",
+  "status": "PASS",
+  "checks": {
+    "submission_profile": {
+      "group_name": "TranXuanTruong",
+      "class": "L3A",
+      "members": [
+        {
+          "full_name": "Trần Xuân Truờng",
+          "student_id": "2A202603617",
+          "section_id": "TranXuanTruong-2A202603617",
+          "role": "Environment, verifier, dataset, evaluation and report"
+        }
+      ],
+      "team_size": 1,
+      "identity_consistent": true,
+      "authored_reports_finalized": true
+    },
+    "unit_tests": true,
+    "redteam": true,
+    "main": {
+      "status": "PASS",
+      "experiment_complete": true,
+      "missing_attempts": 0,
+      "records_replayed": 36,
+      "accepted_checked": 8,
+      "rejected_checked": 28,
+      "manifest_checked": true,
+      "exports_and_summary_match": true
+    },
+    "pilot": {
+      "status": "PASS",
+      "experiment_complete": false,
+      "missing_attempts": 4,
+      "records_replayed": 50,
+      "accepted_checked": 0,
+      "rejected_checked": 50,
+      "manifest_checked": true,
+      "exports_and_summary_match": true
+    },
+    "schema_probe": {
+      "status": "PASS",
+      "experiment_complete": false,
+      "missing_attempts": 33,
+      "records_replayed": 3,
+      "accepted_checked": 0,
+      "rejected_checked": 3,
+      "manifest_checked": true,
+      "exports_and_summary_match": true
+    },
+    "unmasked": {
+      "status": "PASS",
+      "experiment_complete": true,
+      "missing_attempts": 0,
+      "records_replayed": 36,
+      "accepted_checked": 0,
+      "rejected_checked": 36,
+      "manifest_checked": true,
+      "exports_and_summary_match": true
+    },
+    "heldout": {
+      "status": "PASS",
+      "experiment_complete": true,
+      "missing_attempts": 0,
+      "records_replayed": 36,
+      "accepted_checked": 8,
+      "rejected_checked": 28,
+      "manifest_checked": true,
+      "exports_and_summary_match": true
+    },
+    "cpu3_interrupted": {
+      "status": "PASS",
+      "experiment_complete": false,
+      "missing_attempts": 34,
+      "records_replayed": 2,
+      "accepted_checked": 0,
+      "rejected_checked": 2,
+      "manifest_checked": true,
+      "exports_and_summary_match": true
+    },
+    "nonempty_accepted_dataset": true,
+    "has_pass_and_fail": true,
+    "independent_oracle": {
+      "status": "PASS",
+      "counts": {
+        "cases": 2427,
+        "real_model_unique_cases": 139,
+        "oracle_pass": 298,
+        "oracle_fail": 2129,
+        "adversarial_cases": 22,
+        "positive_controls": 1,
+        "generated_cases": 2265,
+        "false_acceptances": 0,
+        "false_rejections": 0
+      },
+      "mismatches": [],
+      "method": "Separate parser and pairwise specification checker; no production validator imports",
+      "limitation": "Finite automated differential checks, not human grading or a proof for all inputs"
+    },
+    "heldout_plan_locked_before_generation": true,
+    "no_development_heldout_task_overlap": true,
+    "baselines_diversity_preferences_recomputed": true,
+    "preference_pairs": 5,
+    "local_model_upgrade": {
+      "status": "PASS",
+      "paired_saved_candidates": 36,
+      "model05_pass": 7,
+      "model15_pass": 16,
+      "feedback_task_success": 7,
+      "merged_model15_unique_accepted": 13,
+      "verifier_unchanged": true,
+      "feedback_episodes_verified": true,
+      "initial_responses_reused_without_double_counting": true,
+      "infrastructure_interruption_recorded": true,
+      "independent_oracle": {
+        "status": "PASS",
+        "counts": {
+          "cases": 2499,
+          "real_model_unique_cases": 211,
+          "oracle_pass": 318,
+          "oracle_fail": 2181,
+          "adversarial_cases": 22,
+          "positive_controls": 1,
+          "generated_cases": 2265,
+          "false_acceptances": 0,
+          "false_rejections": 0
+        },
+        "mismatches": [],
+        "method": "Separate parser and pairwise specification checker; no production validator imports",
+        "limitation": "Finite automated differential checks, not human grading or a proof for all inputs"
+      }
+    },
+    "paired_gpu_models": {
+      "status": "PASS",
+      "full_gpu_offload_verified": true,
+      "model15_pass": 12,
+      "model3_pass": 14,
+      "same_task_prompt_seed_schema_backend": true
+    },
+    "public_draft_workflow": {
+      "status": "PASS",
+      "draft_cost_counted": true,
+      "drafts_not_falsely_labeled_pass": true,
+      "physical_calls": 34,
+      "task_success": 4,
+      "independent_oracle": {
+        "status": "PASS",
+        "counts": {
+          "cases": 2576,
+          "real_model_unique_cases": 288,
+          "oracle_pass": 339,
+          "oracle_fail": 2237,
+          "adversarial_cases": 22,
+          "positive_controls": 1,
+          "generated_cases": 2265,
+          "false_acceptances": 0,
+          "false_rejections": 0
+        },
+        "mismatches": [],
+        "method": "Separate parser and pairwise specification checker; no production validator imports",
+        "limitation": "Finite automated differential checks, not human grading or a proof for all inputs"
+      }
+    }
+  }
+}

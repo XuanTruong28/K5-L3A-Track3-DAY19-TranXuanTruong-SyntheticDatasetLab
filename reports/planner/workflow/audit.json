@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "experiment_complete": true,
+  "episodes": 12,
+  "task_success": 4,
+  "physical_calls": 34,
+  "drafts_not_counted_as_final_candidates": true,
+  "maximum_calls_per_task": 3
+}

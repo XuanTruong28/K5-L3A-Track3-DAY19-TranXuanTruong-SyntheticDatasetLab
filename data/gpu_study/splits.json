@@ -1,0 +1,19 @@
+{
+  "task_ids": [
+    "schedule-0300-easy",
+    "schedule-0301-medium",
+    "schedule-0302-hard",
+    "schedule-0303-easy",
+    "schedule-0304-medium",
+    "schedule-0305-hard",
+    "schedule-0306-easy",
+    "schedule-0307-medium",
+    "schedule-0308-hard",
+    "schedule-0309-easy",
+    "schedule-0310-medium",
+    "schedule-0311-hard"
+  ],
+  "task_overlap_with_previous_runs": 0,
+  "purpose": "paired_model_evaluation_on_new_tasks",
+  "development_training_exports_unchanged": true
+}

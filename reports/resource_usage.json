@@ -1,0 +1,15 @@
+{
+  "threads": 2,
+  "context_tokens": 2048,
+  "batch_tokens": 64,
+  "parallel_requests": 1,
+  "gpu_layers": 0,
+  "free_ram_start_mb": 6924.12,
+  "minimum_free_ram_mb": 6302.81,
+  "peak_server_working_set_mb": 577.55,
+  "ram_floor_mb": 2048,
+  "server_working_set_budget_mb": 1200,
+  "pipeline_completed": true,
+  "server_stopped": true,
+  "sample_interval_seconds": 1
+}

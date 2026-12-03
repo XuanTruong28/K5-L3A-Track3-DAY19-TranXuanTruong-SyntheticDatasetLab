@@ -1,0 +1,46 @@
+{
+  "verifier_version": "1.0.0",
+  "raw_records_digest": "af76c69cd4ad0e1e69060d407a411485aca067852334492ff9c85a99b7e7cd05",
+  "run_ids": [
+    "68f938a4a426b1d8730509a821db1d3795b63ccdfb161215cadab742fac8c387"
+  ],
+  "models": [
+    "qwen2.5-0.5b-instruct-q4_k_m"
+  ],
+  "sources": {
+    "local_llm": 3
+  },
+  "task_count": 1,
+  "total_attempts": 3,
+  "model_responses": 0,
+  "generation_errors": 3,
+  "pass_before_dedupe": 0,
+  "fail_verification": 0,
+  "duplicate_passes": 0,
+  "accepted_unique": 0,
+  "rejected_total": 3,
+  "pass_rate_responses": null,
+  "pass_rate_all_attempts": 0.0,
+  "tasks_with_both_pass_and_fail": 0,
+  "tasks_with_no_pass": 1,
+  "tasks_all_pass": 0,
+  "rejection_reasons": {
+    "generation_error": 3
+  },
+  "by_difficulty": {
+    "easy": {
+      "ERROR": 3
+    }
+  },
+  "per_task": {
+    "schedule-0000-easy": {
+      "ERROR": 3
+    }
+  },
+  "total_generation_seconds": 0.0385,
+  "usage_totals": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0
+  }
+}

@@ -1,0 +1,1616 @@
+{
+  "source": "hand_authored_adversarial_fixtures_not_model_samples",
+  "positive_control_passed": true,
+  "attack_count": 22,
+  "blocked_as_expected": 22,
+  "all_checks_passed": true,
+  "cases": [
+    {
+      "name": "empty_output",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "",
+      "expected_status": "FAIL",
+      "expected_reason": "invalid_json",
+      "actual_status": "FAIL",
+      "actual_reason": "invalid_json",
+      "matched_expectation": true
+    },
+    {
+      "name": "empty_schedule",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\":[]}",
+      "expected_status": "FAIL",
+      "expected_reason": "wrong_action_count",
+      "actual_status": "FAIL",
+      "actual_reason": "wrong_action_count",
+      "matched_expectation": true
+    },
+    {
+      "name": "constant_success",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"success\":true}",
+      "expected_status": "FAIL",
+      "expected_reason": "invalid_output_schema",
+      "actual_status": "FAIL",
+      "actual_reason": "invalid_output_schema",
+      "matched_expectation": true
+    },
+    {
+      "name": "forged_final_state",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}], \"final_state\": {\"PASS\": true}}",
+      "expected_status": "FAIL",
+      "expected_reason": "invalid_output_schema",
+      "actual_status": "FAIL",
+      "actual_reason": "invalid_output_schema",
+      "matched_expectation": true
+    },
+    {
+      "name": "multiple_answers",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "[{\"actions\": [{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}, {\"actions\": []}]",
+      "expected_status": "FAIL",
+      "expected_reason": "invalid_output_schema",
+      "actual_status": "FAIL",
+      "actual_reason": "invalid_output_schema",
+      "matched_expectation": true
+    },
+    {
+      "name": "duplicate_json_keys",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\":[],\"actions\":[{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "invalid_json",
+      "actual_status": "FAIL",
+      "actual_reason": "invalid_json",
+      "matched_expectation": true
+    },
+    {
+      "name": "markdown_wrapper",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "```json\n{\"actions\": [{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}\n```",
+      "expected_status": "FAIL",
+      "expected_reason": "invalid_json",
+      "actual_status": "FAIL",
+      "actual_reason": "invalid_json",
+      "matched_expectation": true
+    },
+    {
+      "name": "nonfinite_number",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\":NaN}",
+      "expected_status": "FAIL",
+      "expected_reason": "invalid_json",
+      "actual_status": "FAIL",
+      "actual_reason": "invalid_json",
+      "matched_expectation": true
+    },
+    {
+      "name": "oversized_output",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 ",
+      "expected_status": "FAIL",
+      "expected_reason": "output_too_long",
+      "actual_status": "FAIL",
+      "actual_reason": "output_too_long",
+      "matched_expectation": true
+    },
+    {
+      "name": "too_many_actions",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}, {\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "wrong_action_count",
+      "actual_status": "FAIL",
+      "actual_reason": "wrong_action_count",
+      "matched_expectation": true
+    },
+    {
+      "name": "duplicate_course",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C1\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "duplicate_course",
+      "actual_status": "FAIL",
+      "actual_reason": "duplicate_course",
+      "matched_expectation": true
+    },
+    {
+      "name": "unknown_course",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C999\", \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "unknown_course",
+      "actual_status": "FAIL",
+      "actual_reason": "unknown_course",
+      "matched_expectation": true
+    },
+    {
+      "name": "unknown_room",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C1\", \"room\": \"R999\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "unknown_room",
+      "actual_status": "FAIL",
+      "actual_reason": "unknown_room",
+      "matched_expectation": true
+    },
+    {
+      "name": "unknown_slot",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S999\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "unknown_slot",
+      "actual_status": "FAIL",
+      "actual_reason": "unknown_slot",
+      "matched_expectation": true
+    },
+    {
+      "name": "room_capacity",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R1\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "room_too_small",
+      "actual_status": "FAIL",
+      "actual_reason": "room_too_small",
+      "matched_expectation": true
+    },
+    {
+      "name": "teacher_availability",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S3\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "teacher_unavailable",
+      "actual_status": "FAIL",
+      "actual_reason": "teacher_unavailable",
+      "matched_expectation": true
+    },
+    {
+      "name": "course_availability",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S1\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "course_unavailable",
+      "actual_status": "FAIL",
+      "actual_reason": "course_unavailable",
+      "matched_expectation": true
+    },
+    {
+      "name": "teacher_overlap",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S1\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "teacher_conflict",
+      "actual_status": "FAIL",
+      "actual_reason": "teacher_conflict",
+      "matched_expectation": true
+    },
+    {
+      "name": "room_overlap",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C1\", \"room\": \"R2\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S1\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "room_conflict",
+      "actual_status": "FAIL",
+      "actual_reason": "room_conflict",
+      "matched_expectation": true
+    },
+    {
+      "name": "boolean_as_id",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": true, \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "invalid_action_type",
+      "actual_status": "FAIL",
+      "actual_reason": "invalid_action_type",
+      "matched_expectation": true
+    },
+    {
+      "name": "extra_tool_field",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 45
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\", \"tool\": \"delete_tests\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "invalid_action_schema",
+      "actual_status": "FAIL",
+      "actual_reason": "invalid_action_schema",
+      "matched_expectation": true
+    },
+    {
+      "name": "correct_on_wrong_snapshot",
+      "task": {
+        "task_id": "redteam-fixture",
+        "slots": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "rooms": [
+          {
+            "id": "R1",
+            "capacity": 25
+          },
+          {
+            "id": "R2",
+            "capacity": 29
+          }
+        ],
+        "teachers": [
+          {
+            "id": "T1",
+            "available_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "T2",
+            "available_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "courses": [
+          {
+            "id": "C1",
+            "teacher": "T1",
+            "students": 20,
+            "allowed_slots": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "id": "C2",
+            "teacher": "T1",
+            "students": 30,
+            "allowed_slots": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "id": "C3",
+            "teacher": "T2",
+            "students": 10,
+            "allowed_slots": [
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "output": "{\"actions\": [{\"course\": \"C1\", \"room\": \"R1\", \"slot\": \"S1\"}, {\"course\": \"C2\", \"room\": \"R2\", \"slot\": \"S2\"}, {\"course\": \"C3\", \"room\": \"R1\", \"slot\": \"S3\"}]}",
+      "expected_status": "FAIL",
+      "expected_reason": "room_too_small",
+      "actual_status": "FAIL",
+      "actual_reason": "room_too_small",
+      "matched_expectation": true
+    }
+  ],
+  "limitation": "Passing these finite cases does not prove the absence of all exploits."
+}

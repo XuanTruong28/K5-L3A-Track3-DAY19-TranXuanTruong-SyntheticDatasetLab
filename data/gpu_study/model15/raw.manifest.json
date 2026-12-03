@@ -1,0 +1,20 @@
+{
+  "run_id": "082a882cd1514ac94c37bba8f4a5e37d154f45cc7d868c2d3e333bc01b08988c",
+  "config": {
+    "base_url": "http://127.0.0.1:8019/v1",
+    "model": "qwen2.5-1.5b-instruct-q4_k_m",
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "max_tokens": 400,
+    "timeout_seconds": 120,
+    "json_mode": true,
+    "structured_output": true,
+    "mask_local_constraints": true,
+    "start_seed": 300,
+    "task_count": 12,
+    "attempts_per_task": 3,
+    "generation_seed": 19000
+  },
+  "system_prompt": "You are a course scheduling agent. Return ONLY one JSON object: {\"actions\":[{\"course\":\"C1\",\"room\":\"R1\",\"slot\":\"S1\"},...]}. Use exactly one action per course. Use only IDs from the task. Each course must use an allowed slot and an available slot for its teacher. The room capacity must be at least the students count. No room or teacher can be used twice in the same slot. Do not include explanations, markdown, success flags, or final_state.",
+  "generator_version": "1.2.0"
+}

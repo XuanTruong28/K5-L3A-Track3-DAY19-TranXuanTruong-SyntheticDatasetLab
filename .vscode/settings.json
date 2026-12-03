@@ -1,0 +1,17 @@
+{
+  "files.watcherExclude": {
+    "**/.runtime/**": true,
+    "**/.venv/**": true,
+    "**/__pycache__/**": true
+  },
+  "search.exclude": {
+    "**/.runtime/**": true,
+    "**/.venv/**": true,
+    "**/__pycache__/**": true
+  },
+  "python.analysis.exclude": [
+    "**/.runtime/**",
+    "**/.venv/**",
+    "**/__pycache__/**"
+  ]
+}

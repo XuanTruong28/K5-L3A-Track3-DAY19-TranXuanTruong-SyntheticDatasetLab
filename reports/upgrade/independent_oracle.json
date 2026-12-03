@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "counts": {
+    "cases": 2499,
+    "real_model_unique_cases": 211,
+    "oracle_pass": 318,
+    "oracle_fail": 2181,
+    "adversarial_cases": 22,
+    "positive_controls": 1,
+    "generated_cases": 2265,
+    "false_acceptances": 0,
+    "false_rejections": 0
+  },
+  "mismatches": [],
+  "method": "Separate parser and pairwise specification checker; no production validator imports",
+  "limitation": "Finite automated differential checks, not human grading or a proof for all inputs"
+}

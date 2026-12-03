@@ -1,0 +1,17 @@
+{
+  "threads": 2,
+  "context_tokens": 2048,
+  "batch_tokens": 64,
+  "parallel_requests": 1,
+  "gpu_layers": 0,
+  "free_ram_start_mb": 6439.96,
+  "minimum_free_ram_mb": 5889.77,
+  "peak_server_working_set_mb": 579.2,
+  "ram_floor_mb": 2048,
+  "server_working_set_budget_mb": 1200,
+  "pipeline_completed": true,
+  "server_stopped": true,
+  "sample_interval_seconds": 1,
+  "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f"
+}

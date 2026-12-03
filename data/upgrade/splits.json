@@ -1,0 +1,23 @@
+{
+  "purpose": "evaluation_only",
+  "task_ids": [
+    "schedule-0200-hard",
+    "schedule-0201-easy",
+    "schedule-0202-medium",
+    "schedule-0203-hard",
+    "schedule-0204-easy",
+    "schedule-0205-medium",
+    "schedule-0206-hard",
+    "schedule-0207-easy",
+    "schedule-0208-medium",
+    "schedule-0209-hard",
+    "schedule-0210-easy",
+    "schedule-0211-medium"
+  ],
+  "overlap_with_historical_tasks": 0,
+  "development_training_exports_unchanged": [
+    "data/sft.jsonl",
+    "data/preferences.jsonl"
+  ],
+  "new_initial_responses_reused_without_duplicate_physical_calls": true
+}

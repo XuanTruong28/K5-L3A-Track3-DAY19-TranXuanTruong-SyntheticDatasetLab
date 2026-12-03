@@ -1,0 +1,12 @@
+{
+  "runtime": "llama.cpp b12939 (Windows x64 CPU)",
+  "runtime_url": "https://github.com/ggml-org/llama.cpp/releases/download/b12939/llama-b12939-bin-win-cpu-x64.zip",
+  "runtime_sha256": "68a6b1fa1c3ed2ee6e0944fb2b377b6f751c6f6942d45d12ba186773332978be",
+  "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+  "model_revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "model_url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "model_bytes": 491400032,
+  "note": "Hashes fingerprint downloaded artifacts; they are not publisher attestations.",
+  "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f"
+}

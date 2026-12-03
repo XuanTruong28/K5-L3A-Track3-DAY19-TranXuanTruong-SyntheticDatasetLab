@@ -1,0 +1,94 @@
+{
+  "verifier_version": "1.0.0",
+  "raw_records_digest": "e447815382ac11af4a6603eaafaf4eff21ca52da28be0d948a9c7097837b97cb",
+  "run_ids": [
+    "7540c1a6046def139bda580f71a39621d16d00ac88bbab1541f456b66328585c"
+  ],
+  "models": [
+    "qwen2.5-0.5b-instruct-q4_k_m"
+  ],
+  "sources": {
+    "local_llm": 36
+  },
+  "task_count": 12,
+  "total_attempts": 36,
+  "model_responses": 36,
+  "generation_errors": 0,
+  "pass_before_dedupe": 7,
+  "fail_verification": 29,
+  "duplicate_passes": 1,
+  "accepted_unique": 6,
+  "rejected_total": 30,
+  "pass_rate_responses": 0.19444444444444445,
+  "pass_rate_all_attempts": 0.19444444444444445,
+  "tasks_with_both_pass_and_fail": 5,
+  "tasks_with_no_pass": 7,
+  "tasks_all_pass": 0,
+  "rejection_reasons": {
+    "duplicate_schedule": 1,
+    "room_conflict": 20,
+    "teacher_conflict": 9
+  },
+  "by_difficulty": {
+    "easy": {
+      "PASS": 3,
+      "FAIL": 9
+    },
+    "hard": {
+      "FAIL": 12
+    },
+    "medium": {
+      "PASS": 4,
+      "FAIL": 8
+    }
+  },
+  "per_task": {
+    "schedule-0200-hard": {
+      "FAIL": 3
+    },
+    "schedule-0201-easy": {
+      "PASS": 1,
+      "FAIL": 2
+    },
+    "schedule-0202-medium": {
+      "PASS": 2,
+      "FAIL": 1
+    },
+    "schedule-0203-hard": {
+      "FAIL": 3
+    },
+    "schedule-0204-easy": {
+      "PASS": 2,
+      "FAIL": 1
+    },
+    "schedule-0205-medium": {
+      "PASS": 1,
+      "FAIL": 2
+    },
+    "schedule-0206-hard": {
+      "FAIL": 3
+    },
+    "schedule-0207-easy": {
+      "FAIL": 3
+    },
+    "schedule-0208-medium": {
+      "FAIL": 3
+    },
+    "schedule-0209-hard": {
+      "FAIL": 3
+    },
+    "schedule-0210-easy": {
+      "FAIL": 3
+    },
+    "schedule-0211-medium": {
+      "PASS": 1,
+      "FAIL": 2
+    }
+  },
+  "total_generation_seconds": 104.7554,
+  "usage_totals": {
+    "prompt_tokens": 12366,
+    "completion_tokens": 2713,
+    "total_tokens": 15079
+  }
+}

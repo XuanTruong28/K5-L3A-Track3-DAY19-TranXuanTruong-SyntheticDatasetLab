@@ -1,0 +1,2 @@
+# Preserve exact bytes: plans and submission manifests pin SHA-256 fingerprints.
+* -text

@@ -1,0 +1,4 @@
+{
+  "output": "Available devices:\n  CUDA0: NVIDIA GeForce RTX 3050 Laptop GPU (4095 MiB, 3305 MiB free)\n",
+  "cuda0_found": true
+}

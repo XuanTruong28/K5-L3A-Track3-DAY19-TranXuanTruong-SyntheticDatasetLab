@@ -1,0 +1,379 @@
+{
+  "plan_digest": "06f7c44651950365a8e722fba7fcabd08f6c751c438c0488729c7788120f8974",
+  "model15": {
+    "summary": {
+      "verifier_version": "1.0.0",
+      "raw_records_digest": "88cfaba52365f89f392401d505d19d731f234a6cc9b794f8a8003f84ce20c956",
+      "run_ids": [
+        "082a882cd1514ac94c37bba8f4a5e37d154f45cc7d868c2d3e333bc01b08988c"
+      ],
+      "models": [
+        "qwen2.5-1.5b-instruct-q4_k_m"
+      ],
+      "sources": {
+        "local_llm": 36
+      },
+      "task_count": 12,
+      "total_attempts": 36,
+      "model_responses": 36,
+      "generation_errors": 0,
+      "pass_before_dedupe": 12,
+      "fail_verification": 24,
+      "duplicate_passes": 4,
+      "accepted_unique": 8,
+      "rejected_total": 28,
+      "pass_rate_responses": 0.3333333333333333,
+      "pass_rate_all_attempts": 0.3333333333333333,
+      "tasks_with_both_pass_and_fail": 2,
+      "tasks_with_no_pass": 7,
+      "tasks_all_pass": 3,
+      "rejection_reasons": {
+        "duplicate_schedule": 4,
+        "room_conflict": 16,
+        "teacher_conflict": 8
+      },
+      "by_difficulty": {
+        "easy": {
+          "PASS": 9,
+          "FAIL": 3
+        },
+        "hard": {
+          "FAIL": 12
+        },
+        "medium": {
+          "PASS": 3,
+          "FAIL": 9
+        }
+      },
+      "per_task": {
+        "schedule-0300-easy": {
+          "FAIL": 3
+        },
+        "schedule-0301-medium": {
+          "FAIL": 3
+        },
+        "schedule-0302-hard": {
+          "FAIL": 3
+        },
+        "schedule-0303-easy": {
+          "PASS": 3
+        },
+        "schedule-0304-medium": {
+          "FAIL": 3
+        },
+        "schedule-0305-hard": {
+          "FAIL": 3
+        },
+        "schedule-0306-easy": {
+          "PASS": 3
+        },
+        "schedule-0307-medium": {
+          "PASS": 2,
+          "FAIL": 1
+        },
+        "schedule-0308-hard": {
+          "FAIL": 3
+        },
+        "schedule-0309-easy": {
+          "PASS": 3
+        },
+        "schedule-0310-medium": {
+          "PASS": 1,
+          "FAIL": 2
+        },
+        "schedule-0311-hard": {
+          "FAIL": 3
+        }
+      },
+      "total_generation_seconds": 36.1767,
+      "usage_totals": {
+        "prompt_tokens": 12300,
+        "completion_tokens": 3990,
+        "total_tokens": 16290
+      }
+    },
+    "first_call_pass_tasks": 4,
+    "first_call_task_rate": 0.3333333333333333,
+    "task_success_within_3_calls": 5,
+    "task_success_rate_within_3_calls": 0.4166666666666667,
+    "saved_call_records": 36,
+    "maximum_saved_candidates_per_task": 3,
+    "record_scope": "Completed raw response/error records; separately recorded interrupted requests are excluded"
+  },
+  "model3": {
+    "summary": {
+      "verifier_version": "1.0.0",
+      "raw_records_digest": "d4814e24f7b28a49c9bfdeef8606e457b06574155025c1de465a8a0c9ba4271a",
+      "run_ids": [
+        "3ccee283e3bbcc61a271c6bb753c0becffae172ed73294e537958c8dfdeeb132"
+      ],
+      "models": [
+        "qwen2.5-3b-instruct-q4_k_m"
+      ],
+      "sources": {
+        "local_llm": 36
+      },
+      "task_count": 12,
+      "total_attempts": 36,
+      "model_responses": 36,
+      "generation_errors": 0,
+      "pass_before_dedupe": 14,
+      "fail_verification": 22,
+      "duplicate_passes": 9,
+      "accepted_unique": 5,
+      "rejected_total": 31,
+      "pass_rate_responses": 0.3888888888888889,
+      "pass_rate_all_attempts": 0.3888888888888889,
+      "tasks_with_both_pass_and_fail": 1,
+      "tasks_with_no_pass": 7,
+      "tasks_all_pass": 4,
+      "rejection_reasons": {
+        "duplicate_schedule": 9,
+        "room_conflict": 16,
+        "teacher_conflict": 6
+      },
+      "by_difficulty": {
+        "easy": {
+          "PASS": 12
+        },
+        "hard": {
+          "FAIL": 12
+        },
+        "medium": {
+          "PASS": 2,
+          "FAIL": 10
+        }
+      },
+      "per_task": {
+        "schedule-0300-easy": {
+          "PASS": 3
+        },
+        "schedule-0301-medium": {
+          "PASS": 2,
+          "FAIL": 1
+        },
+        "schedule-0302-hard": {
+          "FAIL": 3
+        },
+        "schedule-0303-easy": {
+          "PASS": 3
+        },
+        "schedule-0304-medium": {
+          "FAIL": 3
+        },
+        "schedule-0305-hard": {
+          "FAIL": 3
+        },
+        "schedule-0306-easy": {
+          "PASS": 3
+        },
+        "schedule-0307-medium": {
+          "FAIL": 3
+        },
+        "schedule-0308-hard": {
+          "FAIL": 3
+        },
+        "schedule-0309-easy": {
+          "PASS": 3
+        },
+        "schedule-0310-medium": {
+          "FAIL": 3
+        },
+        "schedule-0311-hard": {
+          "FAIL": 3
+        }
+      },
+      "total_generation_seconds": 38.5743,
+      "usage_totals": {
+        "prompt_tokens": 12300,
+        "completion_tokens": 2520,
+        "total_tokens": 14820
+      }
+    },
+    "first_call_pass_tasks": 4,
+    "first_call_task_rate": 0.3333333333333333,
+    "task_success_within_3_calls": 5,
+    "task_success_rate_within_3_calls": 0.4166666666666667,
+    "saved_call_records": 36,
+    "maximum_saved_candidates_per_task": 3,
+    "record_scope": "Completed raw response/error records; separately recorded interrupted requests are excluded"
+  },
+  "same_cuda_backend": true,
+  "paired_task_prompt_seed_schema": true,
+  "new_task_split_no_overlap": true,
+  "runtime": {
+    "15": {
+      "threads": 2,
+      "context_tokens": 2048,
+      "batch_tokens": 64,
+      "parallel_requests": 1,
+      "gpu_layers": 99,
+      "free_ram_start_mb": 7141.0,
+      "minimum_free_ram_mb": 4883.79,
+      "peak_server_working_set_mb": 1593.2,
+      "ram_floor_mb": 3072,
+      "server_working_set_budget_mb": 3584,
+      "pipeline_completed": true,
+      "server_stopped": true,
+      "sample_interval_seconds": 1,
+      "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f",
+      "started_at_utc": "2026-12-03T10:22:42.879078+00:00",
+      "saved_records_at_start": 0,
+      "gpu_offloaded_layers": 29,
+      "gpu_total_layers": 29,
+      "generator_active_at_shutdown": false,
+      "finished_at_utc": "2026-12-03T10:23:22.274543+00:00"
+    },
+    "3": {
+      "threads": 2,
+      "context_tokens": 2048,
+      "batch_tokens": 64,
+      "parallel_requests": 1,
+      "gpu_layers": 99,
+      "free_ram_start_mb": 6770.36,
+      "minimum_free_ram_mb": 4270.37,
+      "peak_server_working_set_mb": 2523.71,
+      "ram_floor_mb": 3072,
+      "server_working_set_budget_mb": 3584,
+      "pipeline_completed": true,
+      "server_stopped": true,
+      "sample_interval_seconds": 1,
+      "model_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+      "server_executable_sha256": "09358ee883b2c239144996b6d1467624734b491eec38d4f187d2153b4306fe8f",
+      "started_at_utc": "2026-12-03T10:23:24.810816+00:00",
+      "saved_records_at_start": 0,
+      "gpu_offloaded_layers": 37,
+      "gpu_total_layers": 37,
+      "generator_active_at_shutdown": false,
+      "finished_at_utc": "2026-12-03T10:24:06.804061+00:00"
+    }
+  },
+  "random_baseline": {
+    "source": "python_random_baseline_not_llm",
+    "attempts": 1200,
+    "passes": 284,
+    "pass_rate": 0.23666666666666666,
+    "exact_task_balanced_pass_probability": 0.23852237654320987,
+    "equal_budget_attempts": 36,
+    "equal_budget_passes": 8
+  },
+  "model3_diversity": [
+    {
+      "task_id": "schedule-0300-easy",
+      "difficulty": "easy",
+      "local_action_combinations": 24,
+      "valid_schedule_count": 8,
+      "uniform_local_random_exact_pass_probability": 0.3333333333333333,
+      "observed_unique_pass_schedules": 1,
+      "observed_valid_solution_coverage": 0.125
+    },
+    {
+      "task_id": "schedule-0301-medium",
+      "difficulty": "medium",
+      "local_action_combinations": 96,
+      "valid_schedule_count": 8,
+      "uniform_local_random_exact_pass_probability": 0.08333333333333333,
+      "observed_unique_pass_schedules": 1,
+      "observed_valid_solution_coverage": 0.125
+    },
+    {
+      "task_id": "schedule-0302-hard",
+      "difficulty": "hard",
+      "local_action_combinations": 3456,
+      "valid_schedule_count": 16,
+      "uniform_local_random_exact_pass_probability": 0.004629629629629629,
+      "observed_unique_pass_schedules": 0,
+      "observed_valid_solution_coverage": 0.0
+    },
+    {
+      "task_id": "schedule-0303-easy",
+      "difficulty": "easy",
+      "local_action_combinations": 32,
+      "valid_schedule_count": 16,
+      "uniform_local_random_exact_pass_probability": 0.5,
+      "observed_unique_pass_schedules": 1,
+      "observed_valid_solution_coverage": 0.0625
+    },
+    {
+      "task_id": "schedule-0304-medium",
+      "difficulty": "medium",
+      "local_action_combinations": 32,
+      "valid_schedule_count": 8,
+      "uniform_local_random_exact_pass_probability": 0.25,
+      "observed_unique_pass_schedules": 0,
+      "observed_valid_solution_coverage": 0.0
+    },
+    {
+      "task_id": "schedule-0305-hard",
+      "difficulty": "hard",
+      "local_action_combinations": 288,
+      "valid_schedule_count": 4,
+      "uniform_local_random_exact_pass_probability": 0.013888888888888888,
+      "observed_unique_pass_schedules": 0,
+      "observed_valid_solution_coverage": 0.0
+    },
+    {
+      "task_id": "schedule-0306-easy",
+      "difficulty": "easy",
+      "local_action_combinations": 24,
+      "valid_schedule_count": 16,
+      "uniform_local_random_exact_pass_probability": 0.6666666666666666,
+      "observed_unique_pass_schedules": 1,
+      "observed_valid_solution_coverage": 0.0625
+    },
+    {
+      "task_id": "schedule-0307-medium",
+      "difficulty": "medium",
+      "local_action_combinations": 72,
+      "valid_schedule_count": 18,
+      "uniform_local_random_exact_pass_probability": 0.25,
+      "observed_unique_pass_schedules": 0,
+      "observed_valid_solution_coverage": 0.0
+    },
+    {
+      "task_id": "schedule-0308-hard",
+      "difficulty": "hard",
+      "local_action_combinations": 2304,
+      "valid_schedule_count": 16,
+      "uniform_local_random_exact_pass_probability": 0.006944444444444444,
+      "observed_unique_pass_schedules": 0,
+      "observed_valid_solution_coverage": 0.0
+    },
+    {
+      "task_id": "schedule-0309-easy",
+      "difficulty": "easy",
+      "local_action_combinations": 8,
+      "valid_schedule_count": 4,
+      "uniform_local_random_exact_pass_probability": 0.5,
+      "observed_unique_pass_schedules": 1,
+      "observed_valid_solution_coverage": 0.25
+    },
+    {
+      "task_id": "schedule-0310-medium",
+      "difficulty": "medium",
+      "local_action_combinations": 24,
+      "valid_schedule_count": 6,
+      "uniform_local_random_exact_pass_probability": 0.25,
+      "observed_unique_pass_schedules": 0,
+      "observed_valid_solution_coverage": 0.0
+    },
+    {
+      "task_id": "schedule-0311-hard",
+      "difficulty": "hard",
+      "local_action_combinations": 288,
+      "valid_schedule_count": 1,
+      "uniform_local_random_exact_pass_probability": 0.003472222222222222,
+      "observed_unique_pass_schedules": 0,
+      "observed_valid_solution_coverage": 0.0
+    }
+  ],
+  "scope": "Paired local model comparison on new tasks with the same CUDA backend; no training claim",
+  "cpu3_trial": {
+    "saved_records": 2,
+    "missing_candidates": 34,
+    "status": "interrupted_by_RAM_guard_not_an_accuracy_estimate"
+  },
+  "main_dataset": "data/gpu_study/model3",
+  "new_saved_call_records": 72
+}

@@ -1,46 +1,55 @@
-# Team
+# TranXuanTruong · Nhóm một người
 
-LAB 19 · Dataset từ environment của bạn. Nhóm 1–3 người · 105 phút trong buổi · nộp 12:45–13:00.
+- Tên nhóm: `TranXuanTruong`
+- Lớp: `L3A`
+- Bộ bài nộp: mã nguồn trong repository và `dist/TranXuanTruong-L3A-Lab19.zip`.
+- Task: sinh lịch học có ràng buộc bằng model local, chấm bằng code, lọc thành dataset.
 
-Hai phần: **environment** (task + verifier) và **dataset** (sinh → chấm → lọc). Nộp ba thứ: code, dataset, README một trang. Cách chấm: [RUBRIC.md](RUBRIC.md).
+| STT | Họ và tên | MSSV | Phạm vi |
+| --: | --- | --- | --- |
+| 1 | Trần Xuân Truờng | 2A202603617 | Toàn bộ environment, verifier, dataset và báo cáo |
 
-## Thông tin nhóm
+## TranXuanTruong-2A202603617
 
-- Tên nhóm (`TenNhom`, không dấu, không khoảng trắng):
-- Lớp: `L3A` / `L3B`
-- Nơi nộp (repo, notebook hoặc thư mục; hình thức tự do, miễn người khác mở ra và hiểu được):
-- Task nhóm chọn:
-
-## Thành viên
-
-Họ tên đầy đủ và MSSV của mọi thành viên. Nhóm một người chỉ điền dòng 1; nhóm hai người để trống dòng 3.
-
-Vai do nhóm tự chia theo hai phần của lab:
-
-- **Environment:** task, `reset` / action / `step`, chỗ model làm việc.
-- **Verifier:** code trả PASS hoặc FAIL kèm lý do, và một ca đã thử lừa verifier (kết quả, và cách vá nếu lách được).
-- **Dataset và README:** số lượt sinh, số giữ, vài mẫu bị loại kèm lý do, giới hạn còn thiếu.
-
-| STT | Họ và tên | MSSV | Vai |
-| --: | --------- | ---- | --- |
-|   1 |           |      |     |
-|   2 |           |      |     |
-|   3 |           |      |     |
-
-## Cá nhân
-
-Mỗi thành viên tự viết một mục bên dưới (chép mẫu, đổi tiêu đề thành họ tên không dấu và MSSV, ví dụ `## NguyenVanAn-20241234`).
-
-## HoVaTen-MSSV
+Nhóm có một thành viên, Trần Xuân Truờng, phụ trách toàn bộ công việc của bài lab. Codex được sử dụng như công cụ hỗ trợ.
 
 ### Phần việc phụ trách
 
-Phần 1 (environment, verifier) hay phần 2 (sinh, chấm, lọc), và file nào.
+Phạm vi phụ trách: xác định task và điều kiện đúng; xây dựng environment, verifier và các ca thử lừa; sinh, chấm, lọc dataset; thống kê và đánh giá kết quả; hoàn thiện README, tài liệu, kiểm tra và bộ bài nộp. File chính: `src/environment.py`, `src/verifier.py`, `src/generate.py`, `src/filter.py`, `src/report.py`; kiểm thử trong `tests/test_lab.py` và `tests/test_evaluation.py`.
 
-### Đóng góp cụ thể
+### Kết quả kỹ thuật đã có
 
-Task làm gì và verifier kiểm điều kiện nào. Ca đã thử lừa: verifier chấm gì, vá thế nào nếu lách được. Nếu phụ trách dataset: sinh bao nhiêu, giữ bao nhiêu, vì sao loại. Nếu dùng AI coding assistant, ghi một dòng ở đây và trong README.
+- Environment có task theo seed, các hành động gán môn vào phòng/ca và trajectory state trước/sau.
+- Verifier kiểm JSON, đủ môn, ID, sức chứa, ca rảnh, trùng phòng và trùng giảng viên. Không tin state hoặc PASS do model tự khai.
+- Bộ red team có 22 ca cố ý sai, gồm `success=true`, JSON key trùng, thiếu/trùng môn, lịch đúng trên snapshot khác. Kết quả thực tế nằm trong `reports/redteam.json`.
+- Các lần thử không thành công được giữ riêng. Số liệu cuối trong `reports/summary.json`; dữ liệu đã giữ trong `data/accepted.jsonl`, mẫu loại và lý do trong `data/rejected.jsonl`.
+- Giai đoạn 0.5B ban đầu: đợt phát triển sinh 36 lượt trên 12 task, 10 PASS/26 FAIL; loại 2 lịch PASS trùng, giữ 8 mẫu. Đánh giá thêm 12 task mới, khóa cấu hình trước khi chạy: 36 lượt, 8 PASS/28 FAIL, giữ riêng 8 mẫu đánh giá. Giai đoạn này gồm 161 record đã lưu, trong đó 3 lỗi request được đếm riêng, không tính thành FAIL của model.
+- Các đợt Main và Held-out dùng JSON schema và action mask cục bộ; pass rate phản ánh quá trình sinh có hỗ trợ ràng buộc từ code.
+- Bộ chấm đặc tả độc lập đối chiếu 2.427 ca, chưa thấy nhầm PASS/FAIL trong tập đã kiểm. Có baseline ngẫu nhiên 2.400 lượt và đếm chính xác số lịch hợp lệ; baseline không được tính vào số mẫu LLM.
+- Xuất 5 cặp preference PASS/FAIL cùng task từ tập phát triển, không dùng task đánh giá để tạo dữ liệu huấn luyện. Chưa thực hiện fine-tune.
+- Nâng model local lên Qwen2.5-1.5B Q4_K_M, đối chiếu với 0.5B trên cùng 12 task seed 200–211. Tỉ lệ phản hồi PASS tăng từ 7/36 (19,44%) lên 16/36 (44,44%); số task giải được trong ba phản hồi tăng từ 5/12 lên 8/12.
+- Triển khai vòng phản hồi từ verifier, tối đa hai lượt sửa. Sáu phản hồi đầu sai được sửa thành công một task; kết quả cuối 7/12 task, chưa vượt lấy mẫu độc lập 1.5B. Giữ đầy đủ các lượt FAIL và liên kết parent/feedback.
+- Dataset 1.5B sau gộp và lọc trùng gồm 13 lịch hợp lệ trong `data/upgrade/accepted.jsonl`. Tổng lịch sử gồm 244 record đã lưu và một request gián đoạn được ghi riêng. Bộ kiểm độc lập mở rộng đối chiếu 2.499 ca, không thấy nhầm PASS/FAIL trong tập đã kiểm; 42 tests PASS.
+- Giai đoạn bổ sung: CPU 3B dừng sau hai phản hồi vì RAM thấp; đối chiếu GPU trên seed 300–311 đạt 12/36 PASS với 1.5B và 14/36 với 3B, cùng giải được 5/12 task. Trên seed 400–411, quy trình bản nháp/sửa và sampling độc lập đều giải được 4/12 task; bản nháp không đem lại cải thiện quan sát được.
+- Toàn bộ lịch sử sau giai đoạn bổ sung có 388 record: 373 phản hồi lịch ứng viên, 12 bản nháp và 3 lỗi request; hai request gián đoạn được ghi riêng. Kiểm cuối gồm 50 tests PASS và 2.576 ca oracle không có sai khác quan sát được. Các tập đánh giá bổ sung không được gộp vào export huấn luyện phát triển.
 
-### Bằng chứng
+**Sử dụng AI coding assistant:** Codex hỗ trợ đọc tài liệu, phân tích yêu cầu, lập kế hoạch, triển khai và chỉnh sửa code, chạy model, kiểm thử và hoàn thiện tài liệu. Thành viên phụ trách toàn bộ các hạng mục và chịu trách nhiệm về nội dung bài nộp.
 
-Đường dẫn file hoặc mã commit. Một lệnh hoặc một lần chạy người khác tính lại được (số sinh, số giữ, số loại). Phần chưa chạy: ghi đúng tình trạng trong mục này và trong README.
+### Giải thích verifier và một mẫu bị loại
+
+Verifier không tin nhãn thành công hoặc state cuối do model khai. Nó đọc JSON, tạo state rỗng, chạy lại từng action và kiểm độc lập lịch cuối. Mỗi môn phải xuất hiện đúng một lần, đủ sức chứa và đúng ca; các môn không được trùng phòng hoặc giảng viên cùng ca. Mẫu `schedule-0000-easy-a2` bị loại với lý do `room_conflict`: các action tạo lịch trùng phòng cùng ca. Output và trajectory được lưu trong `data/rejected.jsonl`.
+
+### Bằng chứng chạy lại
+
+```powershell
+python scripts/verify_all.py
+python -m src.demo
+```
+
+Hai lệnh trên không khởi động model. `reports/verification.json` và `reports/tests.txt` lưu bằng chứng kiểm tra; `docs/IMPLEMENTATION.md` trình bày thiết kế và cơ chế hoạt động.
+
+### Giới hạn
+
+- Chưa train/fine-tune, chưa đánh giá dữ liệu ngoài miền và chưa đánh giá lịch học thực tế quy mô lớn.
+- Kết quả chỉ áp dụng cho miền task và phương pháp sinh có ràng buộc đã mô tả; chưa chứng minh model vượt baseline ngẫu nhiên.
+- Trên tập đối chiếu mới, 1.5B có tỉ lệ PASS quan sát cao hơn baseline nhưng chưa có kết luận tổng quát; hard vẫn 0/12 PASS. Một request bị dừng bởi ngưỡng RAM rồi thử lại, nên ngân sách request bắt đầu không khớp tuyệt đối dù có ba phản hồi được lưu cho mỗi task/phương pháp độc lập.
