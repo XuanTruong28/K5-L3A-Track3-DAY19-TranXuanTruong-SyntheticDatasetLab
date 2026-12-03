@@ -47,5 +47,6 @@
 - Họ tên: Trần Xuân Truờng; MSSV: `2A202603617`.
 - Phân công: toàn bộ environment, verifier, dataset, đánh giá và báo cáo.
 - Công cụ hỗ trợ: Codex; phạm vi sử dụng được khai báo trong `TEAM.md`.
-- Gói nộp: `dist/TranXuanTruong-L3A-Lab19.zip`, kèm danh mục SHA-256 trong `reports/submission_manifest.json`.
+- Nơi nộp chính: [repository GitHub của nhóm](https://github.com/XuanTruong28/K5-L3A-Track3-DAY19-TranXuanTruong-SyntheticDatasetLab), nhánh `main`; có code, dataset, README, TEAM và báo cáo/bằng chứng.
+- ZIP tạo lại bằng `python scripts/package_submission.py`: `dist/TranXuanTruong-L3A-Lab19.zip`. `dist/` chỉ nằm trên máy, không có sẵn trong GitHub; danh mục SHA-256 được lưu trong `reports/submission_manifest.json`.
 - Kiểm tra chấp nhận: `python scripts/verify_all.py`; kiểm tra gói: CRC, SHA-256 và chạy offline sau giải nén.

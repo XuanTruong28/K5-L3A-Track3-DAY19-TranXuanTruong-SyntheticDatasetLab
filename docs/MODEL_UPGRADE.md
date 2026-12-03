@@ -1,5 +1,7 @@
 # Nâng model local và sửa lịch theo phản hồi verifier
 
+Báo cáo này chỉ trình bày giai đoạn đối chiếu CPU 0.5B/1.5B và feedback trên seed 200–211. Các giai đoạn GPU 3B và bản nháp nằm trong [MODEL3_AND_PLANNING.md](MODEL3_AND_PLANNING.md); số liệu kiểm cuối tổng hợp trong [README](../README.md).
+
 ## Thiết kế thí nghiệm
 
 [Plan](../reports/upgrade/plan.json) được khóa trước mọi phản hồi nâng cấp: 12 task seed 200–211, không trùng các task đã dùng. Hai model Qwen2.5-0.5B và Qwen2.5-1.5B đều ở dạng GGUF Q4_K_M; cùng llama.cpp b12939 CPU, prompt, schema, task, sampling seed, temperature 0.8, top_p 0.95, max_tokens 400. Mỗi phương pháp sinh độc lập giữ ba phản hồi/task. Hash của environment, verifier và oracle được giữ nguyên.
